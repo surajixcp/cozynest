@@ -178,7 +178,7 @@ ion-icon {
 }
 
 .slider-item:nth-child(1) {
-  @apply left-[calc(-260px_+_-20px)];
+  @apply left-[calc(-256px_+_-20px)];
 }
 
 .slider-item:nth-child(2) {
@@ -186,35 +186,35 @@ ion-icon {
 }
 
 .slider-item:nth-child(3) {
-  @apply left-[calc(260px_+_20px)];
+  @apply left-[calc(256px_+_20px)];
 }
 
 .slider-item:nth-child(4) {
-  @apply left-[calc((260px_+_20px)_*_2)];
+  @apply left-[calc((256px_+_20px)_*_2)];
 }
 
 .slider-item:nth-child(5) {
-  @apply left-[calc((260px_+_20px)_*_3)];
+  @apply left-[calc((256px_+_20px)_*_3)];
 }
 
 .slider-item:nth-child(6) {
-  @apply left-[calc((260px_+_20px)_*_4)];
+  @apply left-[calc((256px_+_20px)_*_4)];
 }
 
 .slider-item:nth-child(7) {
-  @apply left-[calc((260px_+_20px)_*_5)];
+  @apply left-[calc((256px_+_20px)_*_5)];
 }
 
 .slider-item:nth-child(8) {
-  @apply left-[calc((260px_+_20px)_*_6)];
+  @apply left-[calc((256px_+_20px)_*_6)];
 }
 
 .slider-item:nth-child(9) {
-  @apply left-[calc((260px_+_20px)_*_7)];
+  @apply left-[calc((256px_+_20px)_*_7)];
 }
 
 .slider-item:nth-child(10) {
-  @apply left-[calc((260px_+_20px)_*_8)];
+  @apply left-[calc((256px_+_20px)_*_8)];
 }
 
 /**
@@ -484,13 +484,13 @@ ion-icon {
 \*-------------------------*/
 
 .testimonial-card:nth-child(1) {
-  @apply left-[calc(-450px_+_-20px)]
+  @apply left-[calc(-100%_-_20px)]
   
   /* responsive for sm:635px screen */
-  sm:left-[calc(-580px_+_-30px)]
+  sm:left-[calc(-580px_-_30px)]
   
   /* responsive for md:1000px screen */
-  md:left-[calc(-756px_+_-30px)];
+  md:left-[calc(-756px_-_30px)];
 }
 
 .testimonial-card:nth-child(2) {
@@ -498,7 +498,7 @@ ion-icon {
 }
 
 .testimonial-card:nth-child(3) {
-  @apply left-[calc(450px_+_20px)]
+  @apply left-[calc(100%_+_20px)]
   
   /* responsive for sm:635px screen */
   sm:left-[calc(580px_+_30px)]
@@ -508,7 +508,7 @@ ion-icon {
 }
 
 .testimonial-card:nth-child(4) {
-  @apply left-[calc((450px_+_20px)_*_2)]
+  @apply left-[calc((100%_+_20px)_*_2)]
   
   /* responsive for sm:635px screen */
   sm:left-[calc((580px_+_30px)_*_2)]
